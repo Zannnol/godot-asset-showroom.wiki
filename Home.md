@@ -40,4 +40,4 @@
 ## Contributing & Feedback
 
 Do you want to report a bug or suggest a feature? 
-Feel free to open a ticket in the **[Issues](../../issues)** or visit our **[Project Board](../../projects)** to see the features currently in development!
+Feel free to open a ticket in the **[Issues](https://github.com/Zannnol/godot-asset-showroom/issues)** or visit our **[Project Board](https://github.com/users/Zannnol/projects/3)** to see the features currently in development!
