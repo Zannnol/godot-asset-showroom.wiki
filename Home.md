@@ -3,7 +3,7 @@
 **Godot Asset Viewer** is a lightweight, interactive 3D showroom developed with **Godot 4**. It is designed for technical inspection, real-time PBR visualization, and quality control of 3D assets.
 
 **Godot Asset Viewer** 
-<img width="1890" height="985" alt="Godot-asset-viewer-demo" src="https://github.com/user-attachments/assets/89f32491-be8c-48c2-ae54-13b8fda4b5d3" />
+<img width="100%" align="center" alt="Godot-asset-viewer-demo" src="https://github.com/user-attachments/assets/89f32491-be8c-48c2-ae54-13b8fda4b5d3" />
 
 ---
 
@@ -31,13 +31,13 @@
 
 ## Quick Navigation
 
-**[User Guide](User-Guide)** : Learn how to use the app, camera shortcuts, and inspection tools.
-**[Technical Documentation](Technical-Documentation)** : Learn about the project's architecture, the main scripts (`AssetImporter`, `OrbitCamera`), and the compilation process.
-**[FAQ & Troubleshooting](FAQ-Troubleshooting)** : Solutions to common import and performance issues.
+* **[User Guide](User-Guide)** : Learn how to use the app, camera shortcuts, and inspection tools.
+* **[Technical Documentation](Technical-Documentation)** : Learn about the project's architecture, the main scripts (`AssetImporter`, `OrbitCamera`), and the compilation process.
+* **[FAQ & Troubleshooting](FAQ-Troubleshooting)** : Solutions to common import and performance issues.
 
 ---
 
 ## Contributing & Feedback
 
 Do you want to report a bug or suggest a feature? 
- Feel free to open a ticket in the **[Issues](../../issues)** or visit our **[Project Board](../../projects)** to see the features currently in development!
+Feel free to open a ticket in the **[Issues](../../issues)** or visit our **[Project Board](../../projects)** to see the features currently in development!
